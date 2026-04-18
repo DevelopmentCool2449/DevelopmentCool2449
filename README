@@ -1,0 +1,39 @@
+# -*- mode: org; -*-
+This document isn't that important to read, it's just to keep track of
+my relevant contributions.
+
+Current projects i'm working:
+
+- [[https://github.com/DevelopmentCool2449/colorful-mode][colorful-mode]] (author and co-maintainer, I plan to leave the
+  maintenance to Jen-Chieh (or someone else) in the future).
+
+- [[https://github.com/DevelopmentCool2449/use-package-x][use-package-x]] (previously use-package-extras) (author and
+  maintainer.)
+
+- hideshow.el ([[https://github.com/emacs-mirror/emacs/blob/ee9b2db1cf036d6f511d7e6eea0189073076e7c0/admin/MAINTAINERS#L258][official maintainer]])
+
+- [[https://github.com/DevelopmentCool2449/standard-keys-mode][standard-keys-mode]] (author and maintainer)
+
+- [[https://github.com/emacs-mirror/emacs/blob/af95583f7dad43712c7aafd79d861ea06dd9673a/admin/release-process#L208][Official maintainer of Spanish translations of some Emacs refcards]]
+  (es-survival.tex, es-dired-ref.tex, es-refcard.tex)
+
+Some of my old (or external) projects (and unmaintained)
+
+- [[https://github.com/DevelopmentCool2449/visual-emacs][Visual Emacs Studio]] (an emacs configuration to mimic VSCode
+  (Visually), it was not a serious project and it's very outdated, i
+  don't have plans to rework it)
+
+- [[https://github.com/DevelopmentCool2449/onyx-emacs][Onyx]] (an emacs configuration for org note-taking in Android,
+  probably the first emacs configuration made exclusively for the
+  Android build, i lost interest on it and also i've migrated to Orgzly
+  Revived)
+
+- [[https://github.com/emacs-dashboard/doom-dashboard][doom-dashboard]] (an extension for dashboard-mode to mimic Doom Emacs
+  dashboard.  It was originally [[https://gist.github.com/DevelopmentCool2449/ffc91d1d9b7b16e0f48402b698386f3d][this gist]] and later got interest to
+  become an official extension for [[https://github.com/emacs-dashboard][emacs-dashboard]], i lost interest on
+  it so probably it is obsolete (i don't know who is currently
+  maintaining it (or if it is even maintained)))
+
+- [[https://github.com/DevelopmentCool2449/emacs-svg-badges][emacs-svg-badges]] (collection of SVG badges for your Emacs-related
+  projects or to be used as stickers, it is a simple project, i don't
+  have plans to still working on it)
